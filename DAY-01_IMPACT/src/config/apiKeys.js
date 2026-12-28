@@ -31,7 +31,7 @@ export const GROQ_CONFIG = {
 export const GROQ_TRANSLATION_CONFIG = {
   API_KEY_1: process.env.REACT_APP_GROQ_TRANSLATION_KEY_1,
   API_KEY_2: process.env.REACT_APP_GROQ_TRANSLATION_KEY_2,
-  MODEL: 'llama-3.1-8b-instant',
+  MODEL: 'openai/gpt-oss-120b',
   BASE_URL: 'https://api.groq.com/openai/v1'
 };
 

@@ -799,7 +799,7 @@ const SpeechToText = () => {
         </div>
       )}
 
-      <div className="transcript-container">
+      <div className="transcript-container original-transcript-container">
         <div className="transcript-header">
           <h3>Original Transcript ({getCurrentLanguageDisplay()})</h3>
           <div className="transcript-actions">

@@ -478,6 +478,16 @@
   line-height: 1.8;
 }
 
+.original-transcript-container .transcript-display {
+  background: #1e1e1e;
+}
+
+.original-transcript-container .final-text,
+.original-transcript-container .interim-text,
+.original-transcript-container .placeholder-text {
+  color: #fff;
+}
+
 .final-text {
   color: #333;
   margin-bottom: 0.5rem;
